@@ -1,0 +1,10 @@
+interface:
+  display_name: Autonomous Local Vector Studio
+  short_description: Reconstruct editable vectors locally and verify visual fidelity
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: false

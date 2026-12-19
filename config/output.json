@@ -1,0 +1,24 @@
+{
+  "strict_root": true,
+  "fallback": false,
+  "roles": [
+    "Input",
+    "Work",
+    "Master",
+    "Preview",
+    "Comparison",
+    "Verification",
+    "Logs",
+    "Delivery"
+  ],
+  "optional_roles": [
+    "Adobe_Stock"
+  ],
+  "max_iterations": 10,
+  "max_stagnant_iterations": 2,
+  "pixel_tolerance_8bit": 5,
+  "target_tolerance_match": 99,
+  "target_ssim": 0.99,
+  "target_iou": 0.99,
+  "target_mean_delta_e00": 1
+}
